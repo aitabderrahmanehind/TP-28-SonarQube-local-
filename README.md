@@ -1,15 +1,15 @@
 # TP 28 : Analyse Qualité avec SonarQube
 
-## 🎯 Objectif
+## Objectif
 Ce projet sert de base pour l'analyse de qualité de code avec **SonarQube**. Il s'agit d'une application Maven simple avec des tests unitaires et un plugin JaCoCo pour la couverture de code.
 
-## 🛠️ Structure
+## Structure
 - **Langage** : Java 17
 - **Build** : Maven
 - **Tests** : JUnit 5
 - **Couverture** : JaCoCo
 
-## 🚀 Analyse SonarQube
+## Analyse SonarQube
 
 1.  **Pré-requis** :
     - Un serveur SonarQube local ou distant accessible.
@@ -30,5 +30,5 @@ Ce projet sert de base pour l'analyse de qualité de code avec **SonarQube**. Il
     - La couverture de tests (Code Coverage).
     - La duplication.
 
-## 📦 Qualité du Code
+## Qualité du Code
 Le code a été conçu pour être propre (`Clean Code`) afin de valider le **Quality Gate** par défaut (A en maintenabilité, fiabilité, et sécurité).
